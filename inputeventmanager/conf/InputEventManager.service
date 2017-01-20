@@ -7,7 +7,7 @@ After=dbus.service
 User=root
 Type=dbus
 BusName=org.agl.inputeventmanager
-ExecStart=/usr/AGL/homescreen/InputEventManager
+ExecStart=/usr/AGL/inputeventmanager/InputEventManager
 Restart=on-failure
 RestartSec=5
 
