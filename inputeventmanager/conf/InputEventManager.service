@@ -4,7 +4,6 @@ Requires=dbus.service
 After=dbus.service
 
 [Service]
-User=root
 Type=dbus
 BusName=org.agl.inputeventmanager
 ExecStart=/usr/AGL/inputeventmanager/InputEventManager
